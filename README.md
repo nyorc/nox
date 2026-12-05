@@ -19,6 +19,7 @@ claude plugin install nox --marketplace nyorc/nox
 - `next`：依目前的對話提出接下來可以做的事，並建議先做哪一項，只提議不動手
 - `handoff`：把目前的進度寫成一段 prompt，貼到新的 session 就能接著做下一階段
 - `sketch-it`：把對話或檔案裡一段長文字畫成一張 ASCII 圖
+- `more-options`：針對一個要決定的事提出至少三個方案讓你挑，附上推薦
 
 ## 授權
 
