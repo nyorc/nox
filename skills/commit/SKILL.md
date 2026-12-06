@@ -1,6 +1,6 @@
 ---
 name: commit
-description: 依照 repo 既有的 commit 風格進行 commit。當使用者要求建立 git commit 時觸發。
+description: 依照 repo 既有的 commit 風格進行 commit。當使用者要求建立 git commit 時觸發。要指定 scoped 或 Conventional Commits 格式時改用 scoped-commit 或 conventional-commit。
 ---
 
 # Commit

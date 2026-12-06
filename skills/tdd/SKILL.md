@@ -1,7 +1,7 @@
 ---
 name: tdd
 description: 用測試驅動開發(TDD)寫出一個行為：紅燈、綠燈、重構的循環，搭配 Tidy First。當使用者說「用 TDD」、「測試先行」、「先寫測試」，或執行 /nox:tdd 時觸發。
-argument-hint: "[要寫出的行為]"
+argument-hint: "[<要寫出的行為>]"
 ---
 
 # TDD

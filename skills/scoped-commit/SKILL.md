@@ -1,6 +1,6 @@
 ---
 name: scoped-commit
-description: 建立一個主旨為 `scope: description` 的 git commit，Linux/Git/Go 風格、不帶 type 標籤。當使用者執行 /nox:scoped-commit 或要求 scoped commit（「scoped commit」、「scope 格式 commit」）時觸發。
+description: 建立一個 scoped 格式的 git commit，Linux/Git/Go 風格、主旨不帶 type 標籤。當使用者執行 /nox:scoped-commit，或說「scoped commit」、「scope 格式 commit」時觸發。
 ---
 
 # Scoped Commit
