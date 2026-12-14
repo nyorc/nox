@@ -29,14 +29,14 @@ description: 依照 repo 既有的 commit 風格進行 commit。當使用者要�
    style: scoped (from "parser: handle eof")      # 規則 3
    ```
 
-3. 暫存（stage）：
+3. 暫存 (stage)：
    - 決定範圍：變更分屬多件事時只放最主要，分不出主要次要就提議拆成多個 commit，詢問使用者
    - 檢查機密：.env、憑證等檔案預設不暫存，並告訴使用者略過了哪些檔案
    - 加入：用 `git add <檔案>` 指名
    - 確認：讀 `git diff --cached`，暫存內容符合預期才往下走
 
-4. 提交（commit）：
-   - 預設只寫主旨（`git commit -m "<subject>"`）
+4. 提交 (commit)：
+   - 預設只寫主旨 (`git commit -m "<subject>"`)
    - 主旨用英文寫，不超過 72 個字元，用祈使句，結尾不加句號
    - 符合「訊息本文」的條件才加本文
    - 不加 Co-Authored-By
